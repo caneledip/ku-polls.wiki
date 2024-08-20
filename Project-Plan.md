@@ -1,5 +1,5 @@
 # Final Product
-* a working polls application.
+* a working polls application that work according to the requirements and runnable on Windows, Linux, and MacOS.
 
 # Software Process
 * Develop using Iterative & Incremental.
