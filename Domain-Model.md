@@ -6,5 +6,5 @@
 
 ```
 def vote(choice:Choice):
-    return Vote.objects.filter(choice="choice").count()
+    return choice.vote_set.count()
 ```
