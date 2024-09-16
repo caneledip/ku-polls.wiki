@@ -1,7 +1,7 @@
 # Release Information
 |Version Number| Version Note| Release Date| Notable Change|
 |--------------|-------------|-------------|---------------|
-|1.0.0|Initial release|16/09/2024|[Release Note](Release%20v.1.0.0)|
+|1.0.0|Initial release|16/09/2024|[Release Note](#release-v.1.0.0)|
 
 # Release v.1.0.0
 Initial release version of KU-polls.
