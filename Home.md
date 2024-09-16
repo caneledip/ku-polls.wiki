@@ -9,3 +9,4 @@ You can navigate to the other wiki page from here!
 [[Iteration 2 Plan Page | Iteration-2]]\
 [[Iteration 3 Plan Page | Iteration-3]]\
 [[Iteration 4 Plan Page | Iteration-4]]\
+[[Release | Release]]
